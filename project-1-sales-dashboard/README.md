@@ -1,6 +1,8 @@
 # Sales Performance Dashboard
 
-Power BI dashboard built on simulated 2026 sales data (1,000 rows).
+Power BI dashboard built on simulated 2026 sales data (1,000 rows). 
+
+![Sales dashboard](Dashboard%20png..png)
 
 ## What it shows
 - Total revenue, conversion rate and average order value
